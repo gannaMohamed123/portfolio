@@ -1,0 +1,187 @@
+/* External CSS File */
+
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* Header & Navigation */
+.main-header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #eeeeee;
+    padding: 15px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #2c3e50;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    display: inline;
+    margin-left: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #555555;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.hero-content {
+    position: absolute;
+    bottom: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    width: 75%;
+    max-width: 700px;
+
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.hero-content h2 {
+    font-size: 32px;
+    color: #111111;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #666666;
+    line-height: 1.5;
+}
+
+#exploreBtn {
+    background-color: #2c3e50;
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Properties Section */
+.properties-section {
+    padding: 40px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.properties-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Property Card (Box Model) */
+.property-card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    width: 260px;
+    margin-bottom: 20px;
+}
+
+.property-card img {
+    width: 100%;
+    height: 200px;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-body h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #222222;
+}
+
+.location {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.fav-btn {
+    background: none;
+    border: 1px solid #2c3e50;
+    color: #2c3e50;
+    padding: 8px 12px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
